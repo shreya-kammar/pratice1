@@ -3,6 +3,7 @@ def information(n,u,c):
    print("Name :",n)
    print("USN:",u)
    print("City :",c)
+   return n , u , c 
 
 
 
